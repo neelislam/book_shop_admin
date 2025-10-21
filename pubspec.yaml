@@ -1,0 +1,33 @@
+name: books_smart_app_admin
+description: "Book Smart App Admin App for third year project"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: any
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  firebase_core: ^3.15.2
+  cloud_firestore: ^5.6.12
+  dropdown_button2: ^2.3.9
+  json_annotation: ^4.9.0
+  flutter_localizations:
+  
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  generate: true
